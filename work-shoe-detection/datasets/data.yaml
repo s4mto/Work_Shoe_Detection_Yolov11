@@ -1,0 +1,5 @@
+﻿train: C:/Users/Gebruiker/Desktop/Anticipai/work-shoe-detection/datasets/images/train
+val:   C:/Users/Gebruiker/Desktop/Anticipai/work-shoe-detection/datasets/images/val
+test:  C:/Users/Gebruiker/Desktop/Anticipai/work-shoe-detection/datasets/images/test
+nc: 1
+names: ["work_shoes"]

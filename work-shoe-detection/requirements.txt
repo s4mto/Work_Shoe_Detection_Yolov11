@@ -1,0 +1,7 @@
+ultralytics==8.2.0
+opencv-python
+pandas
+matplotlib
+seaborn
+scikit-learn
+wandb
